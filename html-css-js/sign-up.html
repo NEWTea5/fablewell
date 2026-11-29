@@ -16,7 +16,7 @@
     </nav>
 
     <h2>Sign Up</h2>
-    <form action="sign-up.php" method="post">
+    <form action="sign-up.php" method="post" id="signupForm">
         <label for="username">Username:</label>
         <input type="text" id="username" name="username" required><br><br>
 
@@ -24,9 +24,11 @@
         <input type="email" id="email" name="email" required><br><br>
 
         <label for="password">Password:</label>
-        <input type="password" id="password" name="password" required><br><br>
+        <input type="password" id="signupPassword" name="password" required><br><br>
 
         <input type="submit" value="Sign Up">
+        <p id="signupMessage"></p>
     </form>
+    <script src="script.js"></script>
 </body>
 </html>

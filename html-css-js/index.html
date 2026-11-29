@@ -11,32 +11,56 @@
 
         <h1>FableWell</h1>
         <nav>
-            <!-- <ul> -->
                 <a href="index.html">Home</a>
                 <a href="about.html" target="_blank">About</a>
                 <a href="contact.html" target="_blank">Contact</a>
                 <a href="login.html">Login</a>
                 <a href="sign-up.html">Sign Up</a>
-            <!-- </ul> -->
         </nav>
     </header>
     <main>
+        <div id="filter-buttons">
+            <button type="button" class="filter-btn" data-genre="all">All</button>
+            <button type="button" class="filter-btn" data-genre="fantasy">Fantasy</button>
+            <button type="button" class="filter-btn" data-genre="sci-fi">sci-fi</button>
+            <button type="button" class="filter-btn" data-genre="mystery">Mystery</button>
+            <button type="button" class="filter-btn" data-genre="romance">Romance</button>
+            <button type="button" class="filter-btn" data-genre="horror">Horror</button>
+        </div>
         <div class="story-container">
             <section>
                 <h3>featured stories</h3>
-                <article>
-                    <h4>sample story 1</h4>
+                <article data-genre="fantasy">
+                    <h4>sample fantasy story</h4>
                     <p>lore ipsum dolor sit amet, consectetur adipiscing elit.</p>
                 </article>
-                <article>
-                    <h4>sample story 2</h4>
+                <article data-genre="sci-fi">
+                    <h4>sample sci-fi story</h4>
+                    <p>lore ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </article>
+                <article data-genre="mystery">
+                    <h4>sample mystery story</h4>
+                    <p>lore ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </article>
+                <article data-genre="romance">
+                    <h4>sample romance story</h4>
+                    <p>lore ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </article>
+                <article data-genre="horror">
+                    <h4>sample horror story</h4>
                     <p>lore ipsum dolor sit amet, consectetur adipiscing elit.</p>
                 </article>
             </section>
         </div>
+        <section id="draft-checker">
+            <h2>Story Draft</h2>
+            <textarea id="textInput" rows="5" placeholder="Type or paste your story draft here..."></textarea>
+            <p id="statsWindow">Words: 0 | Estimated Reading Time: 0 min</p>
+        </section>
     </main>
-</body>
 <footer>
     <p>&copy; 2026 FableWell. All rights reserved.</p>
 </footer>
+    <script src="script.js"></script>
+</body>
 </html>
