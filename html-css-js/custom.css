@@ -1,0 +1,56 @@
+:root {
+    --bg-cream: #F7E0BA;
+    --text-forest: #002717;
+    --surface-sage: #b6be9c;
+    --border-leaf: #7b9e87;
+    --accent-coral: #ff5c48;
+}
+
+body {
+    background-color: var(--bg-cream);
+    color: var(--text-forest);
+}
+
+.navbar-fable,
+.footer-fable {
+    background-color: var(--text-forest);
+    color: var(--bg-cream);
+}
+
+.navbar-fable a,
+.navbar-fable .navbar-brand {
+    color: var(--bg-cream);
+}
+
+.navbar-fable a:not(.btn-fable):hover {
+    color: var(--accent-coral)
+}
+
+.story-container {
+    background-color: var(--surface-sage);
+    color: var(--text-forest);
+    border: 1px solid var(--border-leaf);
+}
+
+.btn-fable{
+    background-color: var(--accent-coral);
+    color: #ffffff;
+    border: none;
+}
+
+.btn-fable:hover{
+    background-color: #e04836;
+    color: #ffffff;
+}
+
+.btn-fable-outline{
+    background-color: rgba(182, 190, 156, 0.35);
+    color: var(--text-forest);
+    border: 1.5px solid var(--border-leaf) !important;
+    font-weight: 500;
+}
+
+.btn-fable-outline:hover{
+    background-color: var(--border-leaf);
+    color: #ffffff;
+}
