@@ -1,0 +1,72 @@
+:root {
+  --bg-cream: #F7E0BA;
+  --text-forest: #002717;
+  --surface-sage: #B6BE9C;
+  --border-leaf: #7B9E87;
+  --accent-coral: #FF5C48;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-forest);
+}
+
+.navbar-fable,
+.footer-fable {
+  background-color: var(--text-forest);
+  color: var(--bg-cream);
+}
+
+.navbar-fable a,
+.navbar-fable .navbar-brand {
+  color: var(--bg-cream);
+}
+
+.navbar-fable a:not(.btn-fable):hover {
+  color: var(--accent-coral);
+}
+
+.story-card {
+  background-color: var(--surface-sage);
+  color: var(--text-forest);
+  border: 1px solid var(--border-leaf);
+}
+
+.btn-fable {
+  background-color: var(--accent-coral);
+  color: #ffffff;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  padding: 0.45rem 0.85rem;
+  transition: background-color 0.12s ease;
+}
+
+.btn-fable:hover {
+  background-color: #e04836;
+  color: #ffffff;
+}
+
+.btn-fable:focus {
+  background-color: var(--accent-coral) !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.btn-fable:active {
+  background-color: #b83222 !important;
+  color: #ffffff !important;
+
+.btn-fable-outline {
+  background-color: rgba(182, 190, 156, 0.35);
+  color: var(--text-forest);
+  border: 1.5px solid var(--border-leaf) !important;
+  font-weight: 500;
+}
+
+.btn-fable-outline:hover {
+  background-color: var(--border-leaf);
+  color: #ffffff;
+}
