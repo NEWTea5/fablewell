@@ -73,11 +73,6 @@ function StoryForm({ onSaveStory, editingStory, onCancelEdit }) {
         {step === 1 ? (
           <div className="card story-card shadow-sm p-3 p-md-4">
             <div className="card-body">
-              <div className="d-flex justify-content-between align-items-center mb-2">
-                <span className="badge bg-dark">
-                  Step 1 of 2 &bull; Story Setup
-                </span>
-              </div>
               <h2 className="h4 fw-bold mb-1">
                 {editingStory ? "Edit Story Details" : "Set Up Your Story"}
               </h2>
@@ -182,8 +177,7 @@ function StoryForm({ onSaveStory, editingStory, onCancelEdit }) {
                 </button>
 
                 <span className="badge bg-dark">
-                  Step 2 of 2 &bull; {wordCount}{" "}
-                  {wordCount === 1 ? "word" : "words"}
+                  {wordCount} {wordCount === 1 ? "word" : "words"}
                 </span>
               </div>
 
